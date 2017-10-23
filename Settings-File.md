@@ -11,12 +11,12 @@ timeStep:
 OF:  
 integrationType:  
 flowModel:  
-#Filling in the Template
-**Note**: Do not leave any whitespace after the number values.
-**convergeWeighting**
-**oxTankVolume**
-This is the volume of the oxidizer tank, the value should be in cubic meters.
-**throatArea**
-This the nozzle throat area, the value should be in square meters.
- **exitArea**
-This is the nozzle exit area, the value should be in square meters
+# Filling in the Template
+**Note**: Do not leave any whitespace after the number values.  
+**convergeWeighting**  
+**oxTankVolume**  
+This is the volume of the oxidizer tank, the value should be in cubic meters.  
+**throatArea**  
+This the nozzle throat area, the value should be in square meters.  
+ **exitArea**  
+This is the nozzle exit area, the value should be in square meters.  
