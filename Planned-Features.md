@@ -1,7 +1,6 @@
 # Code
 * Link apogee prediction
 * Add plotter functionality
-* Adding config file for different rocket configurations
 # Research
 * Non constant OF ratio
 # Documentation
