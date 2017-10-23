@@ -12,7 +12,7 @@ OF:
 integrationType:  
 flowModel:  
 # Filling in the Template
-**Note**: Do not leave any whitespace after the number values.  
+**Note**: Do not leave any whitespace in the file except for line breaks.  
 **convergeWeighting**  
 **oxTankVolume**  
 This is the volume of the oxidizer tank, the value should be in cubic meters.  
