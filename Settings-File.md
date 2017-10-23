@@ -3,14 +3,14 @@
 2. Copy the template provided below
 3. Fill in the values as instructed below
 # Template
-convergeWeighting:
-oxTankVolume:
-throatArea:
-exitArea:
-timeStep:
-OF:
-integrationType:
-flowModel:
+convergeWeighting:  
+oxTankVolume:  
+throatArea:  
+exitArea:  
+timeStep:  
+OF:  
+integrationType:  
+flowModel:  
 #Filling in the Template
 **Note**: Do not leave any whitespace after the number values.
 **convergeWeighting**
